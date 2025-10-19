@@ -1,0 +1,23 @@
+{
+  "name": "hand-of-evil",
+  "version": "1.0.0",
+  "repository": "git@github.com:Grief/hand-of-evil.git",
+  "author": "Grief <iamgrief@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "xcursor": "ts-node ./hand-of-evil.ts xcursor",
+    "windows": "ts-node ./hand-of-evil.ts windows",
+    "install-windows": "ts-node ./hand-of-evil.ts install-windows",
+    "gif": "ts-node ./hand-of-evil.ts gif"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "prettier": "latest",
+    "ts-node": "latest",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "unzipper": "^0.12.3"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
